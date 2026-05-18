@@ -1,0 +1,54 @@
+@baseUrl = http://localhost:3000
+
+GET {{baseUrl}}/patients
+Content-Type: application/json
+###
+GET {{baseUrl}}/patients/1
+Content-Type: application/json
+###
+GET {{baseUrl}}/patients?prenom=Mohamed
+Content-Type: application/json
+###
+GET {{baseUrl}}/patients?_sort=createdAt
+Content-Type: application/json
+###
+POST {{baseUrl}}/patients
+Content-Type: application/json
+Accept: application/json
+
+{
+  "numero": "PAT-007",
+  "nom": "Dialla",
+  "prenom": "Aminata",
+  "telephone": "779125450",
+  "adresse": "Bamako",
+  "antecedents": "non renseignés",
+  "createdAt": "2024-06-02T11:00:00Z"
+}
+###
+PUT  {{baseUrl}}/patients/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  "numero": "PAT-001",
+      "nom": " Maiga",
+      "prenom": "Mouhamed",
+      "telephone": "778492734",
+      "adresse": "Bamako",
+      "antecedents": "non renseignés",
+      "createdAt": "2024-06-01T10:00:00Z"
+}
+###
+PATCH  {{baseUrl}}/patients/1
+Content-Type: application/json
+Accept: application/json
+
+{
+  
+      "adresse": "Dakar"
+}
+###
+DELETE  {{baseUrl}}/patients/1
+Content-Type: application/json
+      
